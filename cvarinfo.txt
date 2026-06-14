@@ -1,0 +1,2 @@
+user float LDS_Volume = 1.0;
+user float LDS_Dropoff = 1.0;

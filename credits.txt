@@ -1,0 +1,47 @@
+Sound files were pulled from https://github.com/wildweasel486/ww-drla-sounds
+
+The following is copy and pasted from ww-credits.txt:
+
+Copy-pasted from ww-mixed3.txt:
+1 - SpikeOut: Battle Street
+2 - LOOM (MT-32 version)
+3 - Crimson Shroud
+4 - Devil Crash MD/Dragon's Fury
+5 - Beyond Oasis
+6 - Columns III: Revenge of Columns
+7 - Kirby's Dream Land 3
+8 - ""
+9 - Off The Wall (Atari)
+10 - Seiken Densetsu 3
+11 - Super Tetris 2 + Bombliss
+12 - Wild Guns
+13 - Star Wars: Dark Forces II: Jedi Knight
+14 - Unknown FreeSound.org sound (ww-cash2)
+15 - Forsaken
+16 - Fire Emblem: Genealogy of the Holy War
+17 - Wolfenstein 3D: Spear of Destiny
+18 - Street Fighter: The Movie (Arcade)
+19 - No One Lives Forever
+20 - Law & Order
+21 - They Might Be Giants (Critic Intro, from album "Giants Jubilee")
+22 - TADA from Windows 3.1
+23 - Startup sound from Power Macintosh 8100
+24 - Startup sound from Macintosh Quadra
+25 - From an old version of KDE
+26 - Street Fighter Alpha 3
+27 - "Squares" Flash game
+28 - Sunset Riders (Arcade)
+29 - Xybots
+20 - Full Tilt! Pinball (Space Cadet table)
+31 - Command & Conquer: Red Alert
+32 - Xargon
+33 - Phoenix Wright: Ace Attorney
+34 - Jill of the Jungle
+35 - Indeterminate (found in "007: The Spy Who Loved Me" Amiga soundtrack)
+36 - Indeterminate (found in many, many Amiga MOD files)
+37 - Crimsonland
+38 - Descent II
+39 - Deus Ex
+40 - ""
+41 - Die Hard Trilogy
+42 - Soldier of Fortune 2

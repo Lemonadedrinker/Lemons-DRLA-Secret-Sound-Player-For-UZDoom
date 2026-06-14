@@ -1,0 +1,12 @@
+AddOptionMenu "OptionsMenu"
+{
+    Submenu "Lemon's DRLA Secret Sound Randomizer", "LDS_SoundsOptions"
+}
+
+OptionMenu "LDS_SoundsOptions"
+{
+    Title "Lemon's DRLA Secret Sound Randomizer"
+
+    Slider "Volume", "LDS_Volume", 0, 1, 0.1, 1
+    Slider "Dropoff", "LDS_Dropoff", 0, 2, 0.1, 2
+}
