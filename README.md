@@ -1,5 +1,5 @@
 # Lemon's DRLA Secret Sound Player For UZDoom
-This mod adds server-sided secret sounds from the Doom Roguelike Arsenal sound replacement mod.
+This mod adds server-sided secret sounds from the [Doom Roguelike Arsenal sound replacement mod](https://github.com/wildweasel486/ww-drla-sounds).
 The sounds can be heard by nearby players \(with configurable falloff!\) rather than being client-sided.
 This solves the game-breaking issue of players fighting over who gets to enjoy the secret sound.
 
